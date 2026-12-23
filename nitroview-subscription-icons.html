@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NitroView - Subscription Icons (SVG)</title>
+  <style>
+    body {
+      background-color: #0b0e11;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .icon-card {
+      background: #12171c;
+      border: 1px solid #1e2a30;
+      border-radius: 16px;
+      padding: 24px 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .icon-card span {
+      font-size: 14px;
+      font-weight: 600;
+      color: #9ba7b0;
+      letter-spacing: 0.3px;
+    }
+
+    svg {
+      width: 64px;
+      height: 64px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Activate with Code Icon -->
+  <div class="icon-card">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="emeraldGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#19E6A2" />
+          <stop offset="100%" stop-color="#059669" />
+        </linearGradient>
+        <linearGradient id="bgCard" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#172326" />
+          <stop offset="100%" stop-color="#0D1417" />
+        </linearGradient>
+      </defs>
+      <!-- Outer Ticket/Card Shape -->
+      <path d="M16 6H48L56 14V26C52.6863 26 50 28.6863 50 32C50 35.3137 52.6863 38 56 38V50L48 58H16L8 50V38C11.3137 38 14 35.3137 14 32C14 28.6863 11.3137 26 8 26V14L16 6Z" fill="url(#bgCard)" stroke="url(#emeraldGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- Inner Key / Spark -->
+      <path d="M32 14L34.2 19.8L40 22L34.2 24.2L32 30L29.8 24.2L24 22L29.8 19.8L32 14Z" fill="#19E6A2" />
+      <circle cx="32" cy="36" r="5" stroke="url(#emeraldGrad)" stroke-width="2.5" fill="none"/>
+      <path d="M32 41V50M32 45H36M32 48H35" stroke="url(#emeraldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <span>Activate with Code</span>
+  </div>
+
+  <!-- 2. Telegram Stars Icon -->
+  <div class="icon-card">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="starEmerald" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#19E6A2" />
+          <stop offset="55%" stop-color="#0B7A5C" />
+          <stop offset="100%" stop-color="#063B32" />
+        </linearGradient>
+        <linearGradient id="starGold" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FCD34D" />
+          <stop offset="100%" stop-color="#F59E0B" />
+        </linearGradient>
+      </defs>
+      <!-- Outer Faceted Star -->
+      <path d="M32 6L39.6 21.4L56.6 23.9L44.3 35.9L47.2 52.8L32 44.8L16.8 52.8L19.7 35.9L7.4 23.9L24.4 21.4L32 6Z" fill="url(#starEmerald)" stroke="#19E6A2" stroke-width="1.5" stroke-linejoin="round"/>
+      <!-- Gold Crypto Facet Highlights -->
+      <path d="M32 6L32 32L7.4 23.9L24.4 21.4L32 6Z" fill="url(#starGold)" opacity="0.28"/>
+      <path d="M32 32L44.3 35.9L47.2 52.8L32 44.8V32Z" fill="#06211E" opacity="0.45"/>
+      <!-- Inner Sharp Star Outline -->
+      <path d="M32 16L36.2 24.5L45.6 25.9L38.8 32.5L40.4 41.9L32 37.5L23.6 41.9L25.2 32.5L18.4 25.9L27.8 24.5L32 16Z" stroke="url(#starGold)" stroke-width="2" fill="none" stroke-linejoin="round"/>
+      <circle cx="32" cy="30" r="2.2" fill="#FCD34D"/>
+    </svg>
+    <span>Telegram Stars</span>
+  </div>
+
+</body>
+</html>
